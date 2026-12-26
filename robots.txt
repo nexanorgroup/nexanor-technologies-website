@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /admin-
+Disallow: /dashboard.html
+Disallow: /profile.html
+Disallow: /quotations.html
+Disallow: /invoices.html
+Disallow: /payments.html
+Disallow: /notifications.html
+Sitemap: https://your-domain.example/sitemap.xml
